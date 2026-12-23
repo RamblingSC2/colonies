@@ -1,0 +1,36 @@
+.orders_list {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+
+    height: 100%;
+    width: 100%;
+}
+
+.orders_list button {
+    color: #222;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 4rem;
+
+    transition: color 0.2s;
+}
+
+.orders_list button:hover {
+    color: #444;
+}
+
+.orders_list .end_turn {
+    color: #e03131;
+}
+
+
+.action_form {
+    height: 100%;
+    width: 100%;
+
+    padding: 2rem 1rem;
+}

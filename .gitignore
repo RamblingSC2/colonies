@@ -1,0 +1,30 @@
+/target
+Cargo.lock
+idea.md
+/python
+
+
+# Logs
+/colonies/logs
+/colonies/*.log
+/colonies/npm-debug.log*
+/colonies/yarn-debug.log*
+/colonies/yarn-error.log*
+/colonies/pnpm-debug.log*
+/colonies/lerna-debug.log*
+
+/colonies/node_modules
+/colonies/dist
+/colonies/dist-ssr
+/colonies/*.local
+
+# Editor directories and files
+/colonies/.vscode/*
+/colonies/!.vscode/extensions.json
+/colonies/.idea
+/colonies/.DS_Store
+/colonies/*.suo
+/colonies/*.ntvs*
+/colonies/*.njsproj
+/colonies/*.sln
+/colonies/*.sw?

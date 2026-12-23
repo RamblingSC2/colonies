@@ -1,0 +1,10 @@
+export const CAPITOL = 1; // Grants highly increased travel speed between friendly territory, heavily decreases mountain travel time, water travel time, and ignores cold, there can only be one
+export const ISLAND = 2; // Increased travel time
+export const IRON_DEPOSIT = 4; // Allows for iron mining
+export const GOLD_DEPOSIT = 8; // Allows for gold mining
+export const RICH_SOIL = 16; // Increased farm output
+export const GRASSLAND = 32; // Allows for farms and barns
+export const MOUNTAIN = 64; // Increases colony wall health and attack resistance but increases travel time
+export const TROPICAL_CLIMATE = 128; // allows for plantain farms, disallows Deposits
+export const ON_CONTINENTAL_SHELF = 256; // Decreases travel time between other islands on the continental shelf, needs island
+export const COLD_CLIMATE = 512; // Decreased farm output, increases incoming travel time
